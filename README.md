@@ -31,6 +31,7 @@ src/
 │   ├── Storage.js
 │── App.jsx
 │── main.jsx
+
 🔑 Key Functionalities
 🔹 Register Page
 Form input handling
