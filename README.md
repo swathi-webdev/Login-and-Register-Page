@@ -1,16 +1,71 @@
-# React + Vite
+# 🔐 React Authentication App (Register & Login)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A fully functional authentication system built using **React + Vite**, featuring user registration, login, API integration, and protected routes.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Features
 
-## React Compiler
+* ✅ User Registration with Form Validation
+* ✅ Login Authentication
+* ✅ Firebase API Integration
+* ✅ Error Handling & Validation Messages
+* ✅ Loading Spinner for API Requests
+* ✅ Protected Dashboard (Route Guarding)
+* ✅ Local Storage Authentication Handling
+* ✅ Clean UI with Responsive Design
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* **Frontend:** React JS (Vite)
+* **Styling:** CSS / Bootstrap
+* **Routing:** React Router DOM
+* **API Handling:** Axios
+* **Authentication:** Firebase API
+* **State Management:** useState, useEffect
+
+---
+
+## 📂 Project Structure
+
+```
+src/
+│── components/
+│── pages/
+│   ├── RegisterPage.jsx
+│   ├── LoginPage.jsx
+│   ├── Dashboard.jsx
+│── services/
+│   ├── Api.js
+│   ├── Auth.js
+│   ├── Storage.js
+│── App.jsx
+│── main.jsx
+```
+
+---
+
+## 🔑 Key Functionalities
+
+### 🔹 Register Page
+
+* Form input handling
+* Validation (email, password)
+* API request for user creation
+* Loading spinner and error display
+
+### 🔹 Login Page
+
+* User authentication via API
+* Error handling
+* State management for user data
+
+### 🔹 Security
+
+* Protected routes (Dashboard access blocked without login)
+* Token stored in localStorage
+* Authentication check using custom logic
+
+---
