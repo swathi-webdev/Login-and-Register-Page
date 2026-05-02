@@ -43,8 +43,8 @@ function Dashboard(){
                 <h3>Dashboard page</h3>
                 {user.name&&user.email&&user.localId ?
                (<div>
-                    <p className="text-bold " >Hi {user.name}, your Firebase ID is {user.localId }</p>
-                <p>Your email is {user.email}</p>
+                    <p className="text-bold " >Hi {user.name}</p>
+                {/* <p>Your email is {user.email}</p> */}
 
                 </div>):<p>Loading...</p>
                 }
